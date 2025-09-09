@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Function</title>
+    <!-- <script src="functionDeclaration.js"></script> -->
+  </head>
+  <body>
+    <h1>Learn JavaScript</h1>
+
+    <script>
+      // <==========Variable==========>
+
+      // <========Var========>
+      // var:- It is not used because it override the value
+      //  var a = 10
+      //  console.log(a);
+
+      //  var a=20;
+      //  console.log(a);
+
+      //  var b=30
+      //  console.log(b);
+
+      //  var b=40
+      //  console.log(b);
+
+      // //  let
+      // let c
+      //    c=100;
+      //    console.log(c);
+
+      // c=200;
+      // console.log(c);
+
+      //    let d=400;
+      //    console.log(d);
+
+      //   //  let d=500
+      //   //  console.log(d);
+
+      //   // const
+      //   // const:- only declare and initalize at the same time
+      //   const e = 1000;
+      //   console.log(e);
+
+      //   // Datatypes:-
+      //   // PRIMITIVE - 7
+      //   // i) Number:- 1
+      //      let a1 = 10.765
+      //      console.log(a1);
+      //      console.log(typeof a1);
+
+      //   // II) String
+      //     let a2 = 'JavaScript'
+      //     console.log(a2);
+      //     console.log(typeof a2);
+
+      //   // iii) Boolean
+      //    let a3 = true
+      //    console.log(a3);
+      //    console.log(typeof a3);
+      //   //  console.log(typeof typeof typeof a3);
+
+      //   // iv) undefined
+      //    let a4 = undefined
+      //    console.log(a4);
+      //    console.log(typeof a4);
+
+      //   // v) null
+      //     let a5 = null
+      //     console.log(a5);
+      //     console.log(typeof a5);
+
+      //   // vi) bigInt
+      //   let a6 = 9999999999;
+      //   console.log(a6);
+      //   console.log(typeof a6);
+
+      //   let a7 = 99999999999999999999999n;
+      //   console.log(a7);
+      //     console.log(typeof a7);
+
+      // vii) Symbol
+      // let s1 = Sysmbol("js")
+      // let s2 = Sysmbol("@")
+      // console.log(s1);
+      // console.log(s2);
+      // console.log(s1 == s2);
+
+      // 2) NON-PRIMITIVE
+      // i) array
+      // ii) objects
+      // iii) functions
+
+      // PRIMITIVE (iMMUTABLE ) AND NON-PRIMITIVE (MUTABLE)
+
+      // HOSTING : moving declaraiton part at the top of the native code
+      // console.log(a);
+      // console.log(b)
+      // console.log(c)
+
+      // var a = 900
+      // let b = 300
+      // const c = 500
+
+      // console.log(a);
+
+      // debugger
+      // console.log("Start");
+      // console.log(a)
+      // console.log(b)
+      // var a;
+      // a = 90;
+      // console.log(a);
+      // var b = 80;
+      // console.log(a,b)
+      // a = 700
+      // console.log("End");
+
+      // TEMPORAL DEAD ZONE (TDZ) : time period between accessing a variable before declaration. it occors with let and const variable
+
+      // debugger;
+      // console.log("Start");
+      // console.log(a);
+      // let a = 10;
+      // console.log(a);
+
+      //  # THREE WAYS OF CREATING VARIABLES
+      //   1) var
+      //   2) let
+      //   3) const
+
+      //# TWO TYPES OF VARIABLES :
+      // 1) GLOBAL VARIABLE : access anywhere within code.
+      // 2) LOCAL VARIABLES : have limited access / can be accessed with in block
+
+      //  # TYPES OF SCOPES
+      //   1) GLOBAL SCOPE
+      //   2) SCRIPT SCOPE
+      //   3) BLOCK SCOPE
+      //   4) LOCAL SCCOPE
+
+      // !global variable
+      // debugger
+      // var a1 = 10 // global scope & global variable
+      // let a2 = 20  // script scope & global variable
+      // const a3 = 30; //script scope & global variable
+
+      // # local variables
+
+      // inside conditional or looping
+      // debugger;
+      // if(true){
+      //   var b1 = 100; //global variable and global scope
+      //   let b2 = 200;//local variable and block scope
+      //   const b3 = 300;//local variable and block scope
+      // }
+      // console.log(b2)
+
+      // inside functions
+      // debugger;
+      // function demo(){
+      //   var c1 = 1000; //local variable and local scope
+      //   const c2 = 2000; //local variable and local scope
+      //   let c3 = 3000;  // local variable and local scope
+      // }
+      // demo(c2);
+
+      // Function
+      //  function declaration
+      // function CSKTeam(){
+      //   console.log("CSK")
+      //   console.log("DHONI")
+      //   console.log("JADDU")
+      //   console.log("RITURAJ")
+
+      // }
+      // CSKTeam()   //function call / function invokaton
+
+      // function RCBTeam(){
+      //  console.log("RCB");
+      //  console.log("VIRAT");
+      //  console.log("SALT");
+      //  console.log("RAJAT");
+
+      // }
+      // RCBTeam()
+
+      // 1) NAMED FUNCTION : function which has name
+      // we can call function before declaration due to function hoisting.
+      //NOte:- function hoisting only occur in  NAMED FUNCTION
+
+      // greet()  //work due to function hoisting
+      // function greet() {
+      //   console.log("Welcome")
+      // }
+
+      // 2) ANONYMOUS FUNCTION : function without name
+
+      // function (){
+      //   console.log("I am Anonymous");
+      // }
+
+      // 3) FUNCCTION EXPRESSION
+      // console.log(a1);
+      // a1()
+      //    var a1 = function (){
+      //     console.log("I am Anonymous called using function expression")
+      //    }
+      //    console.log(a1);
+      //    a1()
+
+      // 4) PARAMERRIZED FUNCTION
+      // here, n1 and n2 are parameters.
+      // parameters are containers used to store arguments
+
+      // function sum(n1=0 ,n2 =0){
+      // let n1 = 10;
+      //   // let n2 = 20;
+      //   let res = n1 +n2
+      //   console.log(res);
+      // }
+      //  sum(10,20);  //Arguments
+      //  sum(50);
+
+      // 5) FIRST-CLASS FUNCTION
+      //  var d =function demo(){
+      //   console.log("I am Demo")
+      //  }
+      //    d()
+
+      //  function getEmail(firstName , lastName){
+      //   let email = firstName + "." + lastName + "@gamil.com";
+      //   return email;
+      //  }
+
+      //    function printDetails(firstName , lastName){
+      //      let data = getEmail (firstName , lastName)
+      //      return data
+      //    }
+      //     let returnVal = printDetails("John", "Doe");
+      //     console.log(returnVal);
+
+      // ........GEC WITH FUNCTION
+      // Example 1
+      // debugger
+      // console.log("Start");
+      // console.log(a);
+      // var a;
+      // greet();
+      // console.log(b);
+      // function greet(){
+      //   console.log("Welcome");
+      // }
+      // console.log(greet);
+      // a = 80;
+      // var b = 90;
+      // console.log("End");
+
+      // .....................EXAMPLE 2
+      // debugger
+      // console.log(a);
+      // var a = 10;
+      // console.log(demo);
+      // var b = 70;
+      // console.log(a,b);
+      // function demo(){
+      //   var x = 100;
+      //   let y = 800;
+      //   console.log(x,y);
+      // }
+      // console.log(demo());
+      // console.log(b,a);
+
+      // !------------EXAMPLE 3
+      // debugger
+      //  console.log("Start");
+      //  console.log(student);
+      //  var a = 10;
+      //  console.log(a);
+      //  var student = function (){
+      //   console.log("I am Student Func");
+      //  }
+      //  console.log(student);
+      //  const b = 900;
+      //  console.log(a,b);
+      //  student();
+
+      // console.log("Start");
+      // console.log(fun());
+      // var a;
+      // console.log(test);
+      // function fun(){
+      //   let x = 10;
+      //   let y = 20;
+      //   let sum = x + y;
+      //   return sum;
+      // }
+      // var test = function(){
+      //    console.log("I am test");
+      // }
+      // console.log(fun());
+      // console.log(test());
+      // console.log("End");
+
+      //METHOD REVISION
+      //....NOTE : "this" keyword always point to window object
+
+      // console.log(window); //window (GLOBAL OBJECT)
+      // console.log(this); //window object
+
+      // let arr = [this];
+      // console.log(arr[0]); //window object
+
+      // function demo(){
+      //   console.log(this);
+      // }
+      // demo();
+
+      // let obj1 = {
+      //   x : this,
+      // };
+      // console.log(obj1.x); //window object
+
+      // function getFullname() {
+      //   console.log(this.first_name, this.last_name);
+      // }
+
+      // function getCourseDetails(sub1, sub2, sub3) {
+      //   console.log(
+      //     this.first_name + " " + this.last_name + " " + "has opted",
+      //     sub1,
+      //     sub2,
+      //     sub3
+      //   );
+      // }
+
+      // Function getEmail() {
+      //    console.log(this.)
+      // }
+
+      // let Student = {
+      //   id: 1,
+      //   first_name: "John",
+      //   last_name: "Doe",
+      // };
+
+      // // Student.getFullname();
+
+      // let Employee = {
+      //   id: 1,
+      //   first_name: "Alex",
+      //   last_name: "Costa",
+      // };
+
+      //! call(), apply(), and bind()
+
+      //!------> call()
+      // getFullname.call(Student);
+    
+      // getCourseDetails.call(Student, "HTML", "CSS", "JS");
+       
+      //   getFullname.apply(Employee);
+      //   getFullname.apply(Employee, ["NODE", "EXPRESS"]);
+
+      //   // -- BIND()
+      //   let boundedFunc = getEmail.bind(Student, [])
+      //   let a = 10;
+      //   console.log(a);
+      //   console.log("Hii");
+      //   boundedFunc();
+
+
+    //  Constructor Function
+
+    //   function Student (id, fname, lname){
+    //     this.id = id;
+    //     this.firstname = fname;
+    //     this.lastname = lname;
+    //   } 
+
+    //   let s1 = new  Student(1, "Raj", "Singh");
+    //   console.log(s1);
+
+    //   // OBJEC METHODS
+    //   // Object.keys()
+    //    console.log(Object.keys(s1));
+      
+    //   // Object.values()
+    //     console.log(Object.values(s1));
+
+    //   // Object.entries()\
+    //   let val= (Object.entries(s1))
+    //    console.log(val);
+      
+    //   // Object.fromEntries()
+    //    let convertedObj = object.from.Entries(val)
+    //    console.log(convertedObj);
+
+    // </script>
+
+    <button onclick="getUsers()">fetch user data</button>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
